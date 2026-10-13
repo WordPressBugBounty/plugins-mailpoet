@@ -709,6 +709,10 @@ class Functions {
     return wp_parse_url($url, $component);
   }
 
+  public function wpRegistrationUrl() {
+    return wp_registration_url();
+  }
+
   public function wpSpecialcharsDecode($string, $quoteStyle = ENT_NOQUOTES) {
     return wp_specialchars_decode($string, $quoteStyle);
   }
@@ -743,6 +747,10 @@ class Functions {
 
   public function wpSafeRedirect($location, $status = 302) {
     return wp_safe_redirect($location, $status);
+  }
+
+  public function wpSalt($scheme = 'auth') {
+    return wp_salt($scheme);
   }
 
   public function wpValidateRedirect($location, $fallbackUrl = '') {

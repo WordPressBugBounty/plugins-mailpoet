@@ -905,43 +905,43 @@ return array(
  'path' => $vendorDir . '/automattic/jetpack-autoloader/src/class-container.php'
  ),
  'Cron\\AbstractField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/AbstractField.php'
  ),
  'Cron\\CronExpression' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/CronExpression.php'
  ),
  'Cron\\DayOfMonthField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/DayOfMonthField.php'
  ),
  'Cron\\DayOfWeekField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/DayOfWeekField.php'
  ),
  'Cron\\FieldFactory' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/FieldFactory.php'
  ),
  'Cron\\FieldFactoryInterface' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/FieldFactoryInterface.php'
  ),
  'Cron\\FieldInterface' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/FieldInterface.php'
  ),
  'Cron\\HoursField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/HoursField.php'
  ),
  'Cron\\MinutesField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/MinutesField.php'
  ),
  'Cron\\MonthField' => array(
- 'version' => '3.3.3.0',
+ 'version' => '3.5.0.0',
  'path' => $vendorDir . '/dragonmantank/cron-expression/src/Cron/MonthField.php'
  ),
  'EmailEditorVendor_Attribute' => array(
@@ -1980,6 +1980,10 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/doctrine/dbal/src/Platforms/Keywords/MariaDb117Keywords.php'
  ),
+ 'MailPoetVendor\\Doctrine\\DBAL\\Platforms\\Keywords\\MariaDb123Keywords' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/dbal/src/Platforms/Keywords/MariaDb123Keywords.php'
+ ),
  'MailPoetVendor\\Doctrine\\DBAL\\Platforms\\Keywords\\MySQL57Keywords' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/doctrine/dbal/src/Platforms/Keywords/MySQL57Keywords.php'
@@ -2027,6 +2031,10 @@ return array(
  'MailPoetVendor\\Doctrine\\DBAL\\Platforms\\MariaDb110700Platform' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/doctrine/dbal/src/Platforms/MariaDb110700Platform.php'
+ ),
+ 'MailPoetVendor\\Doctrine\\DBAL\\Platforms\\MariaDb120300Platform' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/dbal/src/Platforms/MariaDb120300Platform.php'
  ),
  'MailPoetVendor\\Doctrine\\DBAL\\Platforms\\MySQL57Platform' => array(
  'version' => 'dev-trunk',
@@ -4174,151 +4182,151 @@ return array(
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\AbstractManagerRegistry' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/AbstractManagerRegistry.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/AbstractManagerRegistry.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\ConnectionRegistry' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/ConnectionRegistry.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/ConnectionRegistry.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Event\\LifecycleEventArgs' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Event/LifecycleEventArgs.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Event/LifecycleEventArgs.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Event\\LoadClassMetadataEventArgs' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Event/LoadClassMetadataEventArgs.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Event/LoadClassMetadataEventArgs.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Event\\ManagerEventArgs' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Event/ManagerEventArgs.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Event/ManagerEventArgs.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Event\\OnClearEventArgs' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Event/OnClearEventArgs.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Event/OnClearEventArgs.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Event\\PreUpdateEventArgs' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Event/PreUpdateEventArgs.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Event/PreUpdateEventArgs.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\ManagerRegistry' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/ManagerRegistry.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/ManagerRegistry.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\AbstractClassMetadataFactory' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/AbstractClassMetadataFactory.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/AbstractClassMetadataFactory.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\ClassMetadata' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/ClassMetadata.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/ClassMetadata.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\ClassMetadataFactory' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/ClassMetadataFactory.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/ClassMetadataFactory.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\ColocatedMappingDriver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/ColocatedMappingDriver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/ColocatedMappingDriver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\DefaultFileLocator' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/DefaultFileLocator.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/DefaultFileLocator.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\FileDriver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/FileDriver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/FileDriver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\FileLocator' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/FileLocator.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/FileLocator.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\MappingDriver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/MappingDriver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/MappingDriver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\MappingDriverChain' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/MappingDriverChain.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/MappingDriverChain.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\PHPDriver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/PHPDriver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/PHPDriver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\StaticPHPDriver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/StaticPHPDriver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/StaticPHPDriver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\Driver\\SymfonyFileLocator' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/Driver/SymfonyFileLocator.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/Driver/SymfonyFileLocator.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\MappingException' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/MappingException.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/MappingException.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\ProxyClassNameResolver' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/ProxyClassNameResolver.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/ProxyClassNameResolver.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\ReflectionService' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/ReflectionService.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/ReflectionService.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\RuntimeReflectionService' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/RuntimeReflectionService.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/RuntimeReflectionService.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Mapping\\StaticReflectionService' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Mapping/StaticReflectionService.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Mapping/StaticReflectionService.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\NotifyPropertyChanged' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/NotifyPropertyChanged.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/NotifyPropertyChanged.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\ObjectManager' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/ObjectManager.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/ObjectManager.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\ObjectManagerDecorator' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/ObjectManagerDecorator.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/ObjectManagerDecorator.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\ObjectRepository' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/ObjectRepository.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/ObjectRepository.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\PropertyChangedListener' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/PropertyChangedListener.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/PropertyChangedListener.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Proxy' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Proxy.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Proxy.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\EnumReflectionProperty' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/EnumReflectionProperty.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/EnumReflectionProperty.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\RuntimePublicReflectionProperty' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/RuntimePublicReflectionProperty.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/RuntimePublicReflectionProperty.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\RuntimeReflectionProperty' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/RuntimeReflectionProperty.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/RuntimeReflectionProperty.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\TypedNoDefaultReflectionProperty' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/TypedNoDefaultReflectionProperty.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/TypedNoDefaultReflectionProperty.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\TypedNoDefaultReflectionPropertyBase' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/TypedNoDefaultReflectionPropertyBase.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/TypedNoDefaultReflectionPropertyBase.php'
  ),
  'MailPoetVendor\\Doctrine\\Persistence\\Reflection\\TypedNoDefaultRuntimePublicReflectionProperty' => array(
  'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Persistence/Reflection/TypedNoDefaultRuntimePublicReflectionProperty.php'
+ 'path' => $baseDir . '/vendor-prefixed/doctrine/persistence/src/Reflection/TypedNoDefaultRuntimePublicReflectionProperty.php'
  ),
  'MailPoetVendor\\Gregwar\\Captcha\\CaptchaBuilder' => array(
  'version' => 'dev-trunk',
@@ -6396,10 +6404,6 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/symfony/polyfill-php81/Php81.php'
  ),
- 'MailPoetVendor\\Text_Diff_Renderer_parallel' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/testing/unit-tests/class.Text_Diff_Renderer_parallel.php'
- ),
  'MailPoetVendor\\Twig\\Attribute\\YieldReady' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/twig/twig/src/Attribute/YieldReady.php'
@@ -7160,14 +7164,6 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/class.csstidy.php'
  ),
- 'MailPoetVendor\\csstidy_csst' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/testing/unit-tests/class.csstidy_csst.php'
- ),
- 'MailPoetVendor\\csstidy_harness' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/testing/unit-tests/class.csstidy_harness.php'
- ),
  'MailPoetVendor\\csstidy_optimise' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/class.csstidy_optimise.php'
@@ -7175,14 +7171,6 @@ return array(
  'MailPoetVendor\\csstidy_print' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/class.csstidy_print.php'
- ),
- 'MailPoetVendor\\csstidy_reporter' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/testing/unit-tests/class.csstidy_reporter.php'
- ),
- 'MailPoetVendor\\csstidy_test_csst' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/vendor-prefixed/cerdic/css-tidy/testing/unit-tests/test.csst.php'
  ),
  'MailPoetVendor\\pQuery\\AspEmbeddedNode' => array(
  'version' => 'dev-trunk',
@@ -7560,10 +7548,6 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/AdminPages/PageRenderer.php'
  ),
- 'MailPoet\\AdminPages\\Pages\\AbstractAutomationEmbed' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/lib/AdminPages/Pages/AbstractAutomationEmbed.php'
- ),
  'MailPoet\\AdminPages\\Pages\\Automation' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/AdminPages/Pages/Automation.php'
@@ -7575,14 +7559,6 @@ return array(
  'MailPoet\\AdminPages\\Pages\\AutomationEditor' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/AdminPages/Pages/AutomationEditor.php'
- ),
- 'MailPoet\\AdminPages\\Pages\\AutomationFlowEmbed' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/lib/AdminPages/Pages/AutomationFlowEmbed.php'
- ),
- 'MailPoet\\AdminPages\\Pages\\AutomationPreviewEmbed' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/lib/AdminPages/Pages/AutomationPreviewEmbed.php'
  ),
  'MailPoet\\AdminPages\\Pages\\AutomationTemplates' => array(
  'version' => 'dev-trunk',
@@ -8460,6 +8436,10 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Captcha/BehavioralSignals.php'
  ),
+ 'MailPoet\\Captcha\\CaptchaAudioBuilder' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/lib/Captcha/CaptchaAudioBuilder.php'
+ ),
  'MailPoet\\Captcha\\CaptchaConstants' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Captcha/CaptchaConstants.php'
@@ -8488,9 +8468,17 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Captcha/CaptchaSession.php'
  ),
+ 'MailPoet\\Captcha\\CaptchaSessionLimitException' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/lib/Captcha/CaptchaSessionLimitException.php'
+ ),
  'MailPoet\\Captcha\\CaptchaUrlFactory' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Captcha/CaptchaUrlFactory.php'
+ ),
+ 'MailPoet\\Captcha\\FormRenderStamp' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/lib/Captcha/FormRenderStamp.php'
  ),
  'MailPoet\\Captcha\\PageRenderer' => array(
  'version' => 'dev-trunk',
@@ -10592,6 +10580,10 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Migrations/App/Migration_20260902_130046_App.php'
  ),
+ 'MailPoet\\Migrations\\App\\Migration_20261006_143614_App' => array(
+ 'version' => 'dev-trunk',
+ 'path' => $baseDir . '/lib/Migrations/App/Migration_20261006_143614_App.php'
+ ),
  'MailPoet\\Migrations\\Db\\DbMigrationTemplate' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/Migrator/DbMigrationTemplate.php'
@@ -12436,14 +12428,6 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/WooCommerce/CouponPreProcessor.php'
  ),
- 'MailPoet\\WooCommerce\\Emails' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/lib/WooCommerce/Emails.php'
- ),
- 'MailPoet\\WooCommerce\\Emails\\MarketingConfirmation' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/lib/WooCommerce/Emails/MarketingConfirmation.php'
- ),
  'MailPoet\\WooCommerce\\Helper' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/lib/WooCommerce/Helper.php'
@@ -12591,18 +12575,6 @@ return array(
  'Version_Selector' => array(
  'version' => '5.0.8',
  'path' => $vendorDir . '/automattic/jetpack-autoloader/src/class-version-selector.php'
- ),
- 'Webmozart\\Assert\\Assert' => array(
- 'version' => '1.11.0.0',
- 'path' => $vendorDir . '/webmozart/assert/src/Assert.php'
- ),
- 'Webmozart\\Assert\\InvalidArgumentException' => array(
- 'version' => '1.11.0.0',
- 'path' => $vendorDir . '/webmozart/assert/src/InvalidArgumentException.php'
- ),
- 'Webmozart\\Assert\\Mixin' => array(
- 'version' => '1.11.0.0',
- 'path' => $vendorDir . '/webmozart/assert/src/Mixin.php'
  ),
  '__TwigTemplate_02deb84769839d0a6212d921e633c1fa1d1daa6b34177426293099b2197e4112' => array(
  'version' => 'dev-trunk',
@@ -12784,17 +12756,9 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/generated/twig/88/881c245fead6e881df39f7b65b708321b39f5fcce549dc33f628ff5706dc6d9b.php'
  ),
- '__TwigTemplate_68703d45e463b6257ea13a45bad72fb4415130f87744504021e23211ad9a1ef8' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/generated/twig/ce/ce5a83fb113e4007f11d00ca97dd667b9fee9cbf4f3bafe8627377c3ff29fdb0.php'
- ),
  '__TwigTemplate_69771936f7729c9a253b3046205fd711e18a2640960afd9b37bfd301d1560451' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/generated/twig/ed/eddd15be9a321ba153da72769a187324a4141789a53292de004b743be0807d9c.php'
- ),
- '__TwigTemplate_6998fa3c0bba90234eb4207a8c50b91844fccd5bd64cda59dc2cef5311482d38' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/generated/twig/e3/e36c737083cf86e51afa92742ed90fc3fb791556621b7f681c2995c412d9255b.php'
  ),
  '__TwigTemplate_6bb090e4363ccf65dfc44dfdd29afd49b8cd43e8560b73c07e42dbe29daf558d' => array(
  'version' => 'dev-trunk',
@@ -13120,10 +13084,6 @@ return array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/generated/twig/e2/e2024f2f90f1de362987d47c0b3bdf67530c91358bfad5670477213fb682b8ed.php'
  ),
- '__TwigTemplate_c3a9d4112b913723fcd7e6cca0c582249cb37e80a8c8ea4fa446ee3bf23cb352' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/generated/twig/7b/7b00b3c005883cfaaa810db18140dcbd723a261dd9a07996fea264518c29d410.php'
- ),
  '__TwigTemplate_c560f42919f3fb9a72925687f5688cac4a20481ee76781b56679c599e2f12bf9' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/generated/twig/1a/1a36d546bcd32cc3144b8bb0aa23500fa2381dd12ebbf929075f7aa98c088725.php'
@@ -13251,10 +13211,6 @@ return array(
  '__TwigTemplate_ee165e5b4f8563d8513127bab042c7a2b7959b76320c0c8e57a68effec71bd92' => array(
  'version' => 'dev-trunk',
  'path' => $baseDir . '/generated/twig/9c/9c6f6cdd6082071acdc9b5df1ec4210254563e8c218f2d7f0400d161def83cd7.php'
- ),
- '__TwigTemplate_ee764fa4d8ebf4837f28ad1bc7923b526ff12411aa2afe038ac321b03cb573cd' => array(
- 'version' => 'dev-trunk',
- 'path' => $baseDir . '/generated/twig/52/52b968cc0a0e881519ec5798bd15e10d5855b5575dc133af76ec01da71f9605e.php'
  ),
  '__TwigTemplate_ee976cebab693058b2c927a174913be7ca1208650de50f1e66f3e2d912a58e05' => array(
  'version' => 'dev-trunk',
